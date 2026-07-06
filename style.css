@@ -1,0 +1,111 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body{
+    background:black;
+    color:white;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 5%;
+    position:fixed;
+    width:100%;
+    top:0;
+    background:black;
+    border-bottom:1px solid lime;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+.lo{
+    color:lime;
+}
+
+.menu a{
+    margin-left:20px;
+    text-decoration:none;
+    color:lime;
+    border:1px solid lime;
+    padding:10px 20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    background:lime;
+    color:black;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:100vh;
+    padding:100px 5%;
+}
+
+.text{
+    max-width:500px;
+}
+
+.text h1{
+    font-size:2rem;
+    margin:10px 0;
+}
+
+.text span{
+    color:lime;
+}
+
+.but, .but1{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    margin-right:10px;
+    font-weight:bold;
+}
+
+.but{
+    background:lime;
+    color:black;
+}
+
+.but1{
+    border:1px solid lime;
+    color:lime;
+}
+
+.but1:hover{
+    background:lime;
+    color:black;
+}
+
+.image{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:url("../assets/images/profile.png") center/cover;
+    border:3px solid lime;
+}
+
+@media(max-width:768px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+    .image{
+        margin-top:20px;
+    }
+}
